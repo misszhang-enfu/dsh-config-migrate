@@ -19,13 +19,13 @@
 ## 安装
 
 ```sh
-git clone <仓库地址> ~/.agents/skills/dsh-config-migrate
+git clone https://github.com/misszhang-enfu/dsh-config-migrate.git ~/.agents/skills/dsh-config-migrate
 ```
 
 Windows（PowerShell）：
 
 ```powershell
-git clone <仓库地址> "$env:USERPROFILE\.agents\skills\dsh-config-migrate"
+git clone https://github.com/misszhang-enfu/dsh-config-migrate.git "$env:USERPROFILE\.agents\skills\dsh-config-migrate"
 ```
 
 如果设置了 `DSH_AGENTS_HOME`，放到 `$DSH_AGENTS_HOME/skills/dsh-config-migrate`。安装后重启或重载 DSH，技能即会被加载。
